@@ -1,0 +1,17 @@
+.contentarea {
+    color: rgb(204, 204, 204);
+    text-align: right;
+    font-size: 1.1em;
+    margin-right: 6%;
+    font-style: italic;
+    font-family: 'Michroma', sans-serif;
+    border-bottom: 1px solid gray;
+    position: relative;
+    margin-left: 50px;
+}
+
+.contentarea span {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}

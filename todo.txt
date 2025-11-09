@@ -1,0 +1,13 @@
+landscape layout
+  - link font size
+  - gray line to bottom of screen
+  - shrink logo on resize
+
+portrait layout
+  - kswords logo at top
+  - links stacked vertically
+
+projects page
+
+city background image
+

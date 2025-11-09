@@ -1,0 +1,48 @@
+.menuitem {
+    flex: 1;
+    font-family: 'Michroma', sans-serif;
+    font-size: 2em;
+    text-align: center;
+    margin-right: 4%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.barmenu a:link {
+    color: violet;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition-duration: 200ms;
+    border-image: linear-gradient(to right, black, black) 0;
+    border-style: solid;
+    border-width: 1px;
+    border-top: 0;
+    border-right: 0;
+    border-left: 0;
+}
+
+.barmenu a:visited {
+    color: violet;
+    border: 1px solid black;
+    transition-duration: 200ms;
+    border-top: 0;
+    border-right: 0;
+    border-left: 0;
+}
+
+.barmenu a:hover {
+    color: white;
+    filter: drop-shadow(0 0 0.1rem white);
+    border-image: linear-gradient(90deg, rgb(44, 44, 44) 0%, rgba(255,255,255,1) 50%, rgb(44, 44, 44) 100%) 1;
+    border-width: 1px;
+    border-style: solid;
+    border-top: 0;
+    border-right: 0;
+    border-left: 0;
+    transition-duration: 300ms;
+}
+
+.barmenu {
+    display:block;
+}

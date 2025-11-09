@@ -1,0 +1,48 @@
+.outercontainer {
+    margin: 0%;
+    padding: 0%;
+    --image-height: 0px;
+}
+
+.firstrow {
+    display: flex;
+    margin-left: 5%;
+    height: 55vh;
+}
+
+.secondrow {
+    display: flex;
+    margin-left: 5%;
+    height: 21.4vh;
+}
+
+.thirdrow {
+    display: flex;
+    margin-left: 5%;
+    margin-top: 0.6vh;
+    height: 23vh;
+}
+
+.contentarea {
+    flex: 1;
+}
+
+.klogo {
+    height: 21vh;
+    width: auto;
+    border-top: 2px solid rgb(77, 77, 77);
+    border-bottom: 2px solid rgb(77, 77, 77);
+    border-radius: 13em/3em;
+    text-align: center;
+    padding-top: 0.6vh;
+}
+
+.horizbar {
+    width: 100%;
+    margin-top: 7.4vh;
+    margin-left: 3%;
+}
+
+.vertbar {
+    width: calc(var(--image-height) * 1.4);
+}
