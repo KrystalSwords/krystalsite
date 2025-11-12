@@ -28,8 +28,16 @@ function App() {
     return () => observer.disconnect();
   }, []);
 
+  window.addEventListener('load', function() {
+            document.body.classList.add('showbg');
+  });
+
   return (
     <div className='outercontainer' ref={containerRef} >
+      <div class="bglayer bglayer0"></div>
+      <div class="bglayer bglayer1"></div>
+      <div class="bglayer bglayer2"></div>
+      <div class="bglayer bglayer3"></div>
       <div className='firstrow'>
         <VerticalBar className="vertbar" />
         <ContentArea className='contentarea' />
